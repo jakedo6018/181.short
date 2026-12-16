@@ -238,6 +238,26 @@ nav a {
   color: #171717;
 }
 
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.form-status {
+  margin-top: 10px;
+  font-size: 13px;
+  text-align: center;
+  min-height: 20px;
+}
+
+.form-status.success {
+  color: #1f6f43;
+}
+
+.form-status.error {
+  color: #b42318;
+}
+
 footer {
   background: #171717;
   color: #aaa;
@@ -374,20 +394,17 @@ footer {
   <p class="sub">브랜드 협업 · 협찬 · 광고 등 제휴 문의를 남겨주세요.</p>
 
   <form
+    id="partnership-form"
     class="inquiry-form"
-    action="https://formsubmit.co/jakedo6018@gmail.com"
+    action="https://formspree.io/f/xqpblpzl"
     method="POST">
-
-    <input type="hidden" name="_subject" value="[STREET.FIT.1006] 새로운 제휴 문의가 도착했습니다">
-    <input type="hidden" name="_template" value="table">
-    <input type="text" name="_honey" style="display:none">
 
     <div>
       <label for="partner-name">성함 / 브랜드명 *</label>
       <input
         id="partner-name"
         type="text"
-        name="성함_또는_브랜드명"
+        name="name"
         placeholder="예: 홍길동 / 스트릿브랜드"
         required>
     </div>
@@ -407,7 +424,7 @@ footer {
       <input
         id="partner-contact"
         type="text"
-        name="연락처"
+        name="contact"
         placeholder="010-0000-0000 또는 인스타그램 ID">
     </div>
 
@@ -415,12 +432,13 @@ footer {
       <label for="partner-message">문의 내용 *</label>
       <textarea
         id="partner-message"
-        name="문의_내용"
+        name="message"
         placeholder="제휴 제안 및 문의 내용을 자유롭게 작성해 주세요."
         required></textarea>
     </div>
 
-    <button type="submit" class="submit-btn">제휴 문의 보내기</button>
+    <button type="submit" id="submit-btn" class="submit-btn">제휴 문의 보내기</button>
+    <div id="form-status" class="form-status" aria-live="polite"></div>
 
   </form>
 
@@ -432,6 +450,50 @@ footer {
   <br><br>
   FASHION · DAILY · LIFESTYLE
 </footer>
+
+<script>
+const form = document.getElementById('partnership-form');
+const submitBtn = document.getElementById('submit-btn');
+const formStatus = document.getElementById('form-status');
+
+form.addEventListener('submit', async (event) => {
+  event.preventDefault();
+  submitBtn.disabled = true;
+  submitBtn.textContent = '전송 중...';
+  formStatus.textContent = '';
+  formStatus.className = 'form-status';
+
+  try {
+    const response = await fetch(form.action, {
+      method: form.method,
+      body: new FormData(form),
+      headers: {
+        Accept: 'application/json'
+      }
+    });
+
+    if (response.ok) {
+      form.reset();
+      formStatus.textContent = '제휴 문의가 정상적으로 전송되었습니다. 감사합니다!';
+      formStatus.className = 'form-status success';
+    } else {
+      const data = await response.json().catch(() => ({}));
+      if (data.errors && data.errors.length > 0) {
+        formStatus.textContent = data.errors.map((err) => err.message).join(', ');
+      } else {
+        formStatus.textContent = '전송 중 오류가 발생했습니다. 입력 내용을 확인 후 다시 시도해 주세요.';
+      }
+      formStatus.className = 'form-status error';
+    }
+  } catch (error) {
+    formStatus.textContent = '네트워크 연결을 확인한 뒤 다시 시도해 주세요.';
+    formStatus.className = 'form-status error';
+  } finally {
+    submitBtn.disabled = false;
+    submitBtn.textContent = '제휴 문의 보내기';
+  }
+});
+</script>
 
 </body>
 </html>
