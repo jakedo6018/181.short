@@ -1,0 +1,295 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STREET.FIT.1006 | Fashion & Lifestyle</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f7f4;
+  color: #171717;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 8%;
+  background: #f8f7f4;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #222;
+  margin-left: 25px;
+  font-size: 13px;
+}
+
+.hero {
+  min-height: 620px;
+  background:
+  linear-gradient(#0005, #0005),
+  url('https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=1800')
+  center/cover;
+  display: flex;
+  align-items: center;
+  padding: 8%;
+  color: white;
+}
+
+.hero h1 {
+  font-size: clamp(45px, 8vw, 90px);
+  line-height: 1.05;
+  letter-spacing: -3px;
+}
+
+.hero p {
+  margin-top: 25px;
+  font-size: 15px;
+  letter-spacing: 3px;
+}
+
+.section {
+  padding: 90px 8%;
+}
+
+.section h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.sub {
+  color: #777;
+  margin-bottom: 35px;
+  font-size: 14px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+}
+
+.gallery h3 {
+  margin-top: 15px;
+  font-size: 16px;
+}
+
+.about {
+  background: #171717;
+  color: white;
+  text-align: center;
+  padding: 100px 10%;
+}
+
+.about h2 {
+  font-size: 40px;
+  margin-bottom: 25px;
+}
+
+.about p {
+  color: #ccc;
+  line-height: 2;
+}
+
+.contact {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.contact p {
+  color: #777;
+}
+
+.instagram-btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 16px 38px;
+  border: 1px solid #171717;
+  color: #171717;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 13px;
+  letter-spacing: 2px;
+  transition: 0.3s;
+}
+
+.instagram-btn:hover {
+  background: #171717;
+  color: white;
+}
+
+.instagram-id {
+  margin-top: 22px;
+  font-size: 15px;
+  font-weight: bold;
+  color: #171717;
+}
+
+.instagram-desc {
+  margin-top: 10px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #999;
+}
+
+footer {
+  background: #171717;
+  color: #aaa;
+  text-align: center;
+  padding: 30px;
+  font-size: 12px;
+}
+
+@media(max-width:700px) {
+  header {
+    padding: 20px 5%;
+  }
+
+  .logo {
+    font-size: 17px;
+  }
+
+  nav a {
+    margin-left: 10px;
+    font-size: 11px;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery img {
+    height: 450px;
+  }
+
+  .hero {
+    min-height: 520px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">STREET.FIT.1006</div>
+
+  <nav>
+    <a href="#about">ABOUT</a>
+    <a href="#style">STYLE</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+</header>
+
+<!-- MAIN -->
+<section class="hero">
+  <div>
+    <h1>OWN YOUR<br>STREET.</h1>
+    <p>FASHION · DAILY · LIFESTYLE</p>
+  </div>
+</section>
+
+<!-- STYLE -->
+<section class="section" id="style">
+
+  <h2>MY STYLE</h2>
+  <p class="sub">나만의 감각으로 완성하는 데일리 스타일</p>
+
+  <div class="gallery">
+
+    <div>
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800" alt="데일리 패션">
+      <h3>DAILY LOOK</h3>
+    </div>
+
+    <div>
+      <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=800" alt="스트릿 패션">
+      <h3>STREET STYLE</h3>
+    </div>
+
+    <div>
+      <img src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?w=800" alt="패션 아이템">
+      <h3>MY FAVORITE</h3>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+  <h2>ABOUT US</h2>
+
+  <p>
+    STREET.FIT.1006<br><br>
+    패션에는 정답이 없습니다.<br>
+    나만의 스타일, 나만의 감성,<br>
+    그리고 매일의 특별한 순간을 기록합니다.<br><br>
+    BE YOURSELF. BE UNIQUE.
+  </p>
+
+</section>
+
+<!-- INSTAGRAM -->
+<section class="contact" id="contact">
+
+  <h2>LET'S CONNECT</h2>
+
+  <p>우리의 일상과 스타일을 함께해요.</p>
+
+  <a
+    class="instagram-btn"
+    href="https://www.instagram.com/street.fit1006?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw=="
+    target="_blank"
+    rel="noopener noreferrer">
+
+    INSTAGRAM ↗
+
+  </a>
+
+  <div class="instagram-id">
+    @street.fit1006
+  </div>
+
+  <div class="instagram-desc">
+    FOLLOW MY DAILY FASHION & LIFESTYLE
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 STREET.FIT.1006
+  <br><br>
+  FASHION · DAILY · LIFESTYLE
+</footer>
+
+</body>
+</html>
