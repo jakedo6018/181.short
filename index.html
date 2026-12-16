@@ -158,6 +158,86 @@ nav a {
   color: #999;
 }
 
+.partnership {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 20px 20px 90px;
+  text-align: center;
+}
+
+.partnership-divider {
+  width: 40px;
+  height: 1px;
+  background: #d8d5ce;
+  margin: 0 auto 55px;
+}
+
+.partnership h2 {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.partnership .sub {
+  margin-bottom: 32px;
+}
+
+.inquiry-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  text-align: left;
+}
+
+.inquiry-form label {
+  display: block;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+.inquiry-form input,
+.inquiry-form textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #d5d2ca;
+  background: #ffffff;
+  color: #171717;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.inquiry-form input:focus,
+.inquiry-form textarea:focus {
+  border-color: #171717;
+}
+
+.inquiry-form textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.submit-btn {
+  margin-top: 8px;
+  padding: 16px 32px;
+  background: #171717;
+  color: #ffffff;
+  border: 1px solid #171717;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: transparent;
+  color: #171717;
+}
+
 footer {
   background: #171717;
   color: #aaa;
@@ -205,6 +285,7 @@ footer {
     <a href="#about">ABOUT</a>
     <a href="#style">STYLE</a>
     <a href="#contact">CONTACT</a>
+    <a href="#partnership">INQUIRY</a>
   </nav>
 </header>
 
@@ -281,6 +362,67 @@ footer {
   <div class="instagram-desc">
     FOLLOW MY DAILY FASHION & LIFESTYLE
   </div>
+
+</section>
+
+<!-- PARTNERSHIP -->
+<section class="partnership" id="partnership">
+
+  <div class="partnership-divider"></div>
+
+  <h2>PARTNERSHIP</h2>
+  <p class="sub">브랜드 협업 · 협찬 · 광고 등 제휴 문의를 남겨주세요.</p>
+
+  <form
+    class="inquiry-form"
+    action="https://formsubmit.co/jakedo6018@gmail.com"
+    method="POST">
+
+    <input type="hidden" name="_subject" value="[STREET.FIT.1006] 새로운 제휴 문의가 도착했습니다">
+    <input type="hidden" name="_template" value="table">
+    <input type="text" name="_honey" style="display:none">
+
+    <div>
+      <label for="partner-name">성함 / 브랜드명 *</label>
+      <input
+        id="partner-name"
+        type="text"
+        name="성함_또는_브랜드명"
+        placeholder="예: 홍길동 / 스트릿브랜드"
+        required>
+    </div>
+
+    <div>
+      <label for="partner-email">답변 받으실 이메일 *</label>
+      <input
+        id="partner-email"
+        type="email"
+        name="email"
+        placeholder="example@brand.com"
+        required>
+    </div>
+
+    <div>
+      <label for="partner-contact">연락처 (선택)</label>
+      <input
+        id="partner-contact"
+        type="text"
+        name="연락처"
+        placeholder="010-0000-0000 또는 인스타그램 ID">
+    </div>
+
+    <div>
+      <label for="partner-message">문의 내용 *</label>
+      <textarea
+        id="partner-message"
+        name="문의_내용"
+        placeholder="제휴 제안 및 문의 내용을 자유롭게 작성해 주세요."
+        required></textarea>
+    </div>
+
+    <button type="submit" class="submit-btn">제휴 문의 보내기</button>
+
+  </form>
 
 </section>
 
