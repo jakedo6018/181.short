@@ -100,6 +100,88 @@ nav a {
   font-size: 16px;
 }
 
+.shop-section {
+  background: #f1efe9;
+}
+
+.sponsor-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.sponsor-card {
+  background: #ffffff;
+  border: 1px solid #e5e2da;
+  display: flex;
+  flex-direction: column;
+}
+
+.sponsor-card img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+}
+
+.sponsor-body {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.sponsor-badge {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: #777;
+  border: 1px solid #d8d5ce;
+  padding: 4px 8px;
+  margin-bottom: 12px;
+}
+
+.sponsor-brand {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #777;
+  margin-bottom: 6px;
+}
+
+.sponsor-item {
+  font-size: 18px;
+  font-weight: bold;
+  color: #171717;
+  margin-bottom: 10px;
+}
+
+.sponsor-desc {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 18px;
+  flex: 1;
+}
+
+.sponsor-link {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 10px 18px;
+  border: 1px solid #171717;
+  color: #171717;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  transition: 0.3s;
+}
+
+.sponsor-link:hover {
+  background: #171717;
+  color: #ffffff;
+}
+
 .about {
   background: #171717;
   color: white;
@@ -156,6 +238,55 @@ nav a {
   font-size: 11px;
   letter-spacing: 2px;
   color: #999;
+}
+
+.benefits {
+  padding: 90px 8% 70px;
+  text-align: center;
+}
+
+.benefits .sub {
+  margin-bottom: 45px;
+}
+
+.benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  text-align: left;
+}
+
+.benefit-card {
+  background: #ffffff;
+  border: 1px solid #e5e2da;
+  padding: 34px 28px;
+}
+
+.benefit-num {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #999;
+  margin-bottom: 18px;
+}
+
+.benefit-card h3 {
+  font-size: 18px;
+  margin-bottom: 14px;
+  color: #171717;
+}
+
+.benefit-card p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #555;
+}
+
+.benefit-note {
+  display: block;
+  margin-top: 12px;
+  font-size: 12px;
+  color: #888;
 }
 
 .partnership {
@@ -269,6 +400,8 @@ footer {
 @media(max-width:700px) {
   header {
     padding: 20px 5%;
+    flex-wrap: wrap;
+    gap: 10px;
   }
 
   .logo {
@@ -288,8 +421,20 @@ footer {
     height: 450px;
   }
 
+  .sponsor-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sponsor-card img {
+    height: 380px;
+  }
+
   .hero {
     min-height: 520px;
+  }
+
+  .benefit-grid {
+    grid-template-columns: 1fr;
   }
 }
 </style>
@@ -304,6 +449,7 @@ footer {
   <nav>
     <a href="#about">ABOUT</a>
     <a href="#style">STYLE</a>
+    <a href="#shop">SHOP/협찬</a>
     <a href="#contact">CONTACT</a>
     <a href="#partnership">INQUIRY</a>
   </nav>
@@ -339,6 +485,56 @@ footer {
       <img src="./favorite.jpg" alt="패션 아이템">
       <h3>MY FAVORITE</h3>
     </div>
+
+  </div>
+</section>
+
+<!-- SHOP / SPONSOR -->
+<section class="section shop-section" id="shop">
+
+  <h2>SHOP / 협찬</h2>
+  <p class="sub">협찬 브랜드의 의상과 컨셉을 소개하는 공간입니다. (현재는 예시 화면입니다)</p>
+
+  <div class="sponsor-grid">
+
+    <article class="sponsor-card">
+      <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800" alt="예시 협찬 의상 1">
+      <div class="sponsor-body">
+        <span class="sponsor-badge">예시 · SAMPLE</span>
+        <div class="sponsor-brand">BRAND EXAMPLE 01</div>
+        <h3 class="sponsor-item">오버핏 코튼 트랙 셋업</h3>
+        <p class="sponsor-desc">
+          자연스러운 드롭 숄더와 탄탄한 헤비 코튼 원단으로 편안하면서도 스트릿한 무드를 강조한 브랜드의 시그니처 셋업입니다.
+        </p>
+        <a class="sponsor-link" href="#partnership">브랜드 링크 연결 예정 ↗</a>
+      </div>
+    </article>
+
+    <article class="sponsor-card">
+      <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800" alt="예시 협찬 의상 2">
+      <div class="sponsor-body">
+        <span class="sponsor-badge">예시 · SAMPLE</span>
+        <div class="sponsor-brand">BRAND EXAMPLE 02</div>
+        <h3 class="sponsor-item">빈티지 워싱 레더 자켓</h3>
+        <p class="sponsor-desc">
+          시간이 지날수록 멋이 더해지는 미니멀 라이더 실루엣을 추구하는 브랜드로, 데일리룩에 포인트 아우터로 매치하기 좋습니다.
+        </p>
+        <a class="sponsor-link" href="#partnership">브랜드 링크 연결 예정 ↗</a>
+      </div>
+    </article>
+
+    <article class="sponsor-card">
+      <img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?w=800" alt="예시 협찬 의상 3">
+      <div class="sponsor-body">
+        <span class="sponsor-badge">예시 · SAMPLE</span>
+        <div class="sponsor-brand">BRAND EXAMPLE 03</div>
+        <h3 class="sponsor-item">모노톤 와이드 데님 팬츠</h3>
+        <p class="sponsor-desc">
+          도시적인 모노톤 컬러와 여유로운 와이드 핏을 중심으로, 과하지 않으면서도 개성 있는 데일리 룩을 제안하는 브랜드입니다.
+        </p>
+        <a class="sponsor-link" href="#partnership">브랜드 링크 연결 예정 ↗</a>
+      </div>
+    </article>
 
   </div>
 </section>
@@ -383,6 +579,42 @@ footer {
     FOLLOW MY DAILY FASHION & LIFESTYLE
   </div>
 
+</section>
+
+<!-- PARTNERSHIP BENEFITS -->
+<section class="benefits" id="benefits">
+
+  <h2>WHY PARTNER WITH US</h2>
+  <p class="sub">STREET.FIT.1006과 함께하는 브랜드 제휴 방식</p>
+
+  <div class="benefit-grid">
+
+    <div class="benefit-card">
+      <div class="benefit-num">01</div>
+      <h3>SHOP / 협찬 브랜드 단독 큐레이션</h3>
+      <p>
+        하루 만에 묻히는 SNS 게시글과 달리, 홈페이지 SHOP / 협찬 코너에 브랜드 스토리·의상 컨셉·공식몰 링크를 상시 게시해 지속적인 유입을 만듭니다.
+      </p>
+    </div>
+
+    <div class="benefit-card">
+      <div class="benefit-num">02</div>
+      <h3>고정 광고비 없는 성과형 제휴</h3>
+      <p>
+        초기 고정 광고비 부담 없이, 전용 할인코드 또는 제휴 링크를 통해 실제 판매가 일어난 경우에만 수수료를 정산받는 방식으로 협업할 수 있습니다.
+      </p>
+    </div>
+
+    <div class="benefit-card">
+      <div class="benefit-num">03</div>
+      <h3>실착 콘텐츠 제작 및 홍보</h3>
+      <p>
+        브랜드 의상의 핏과 무드를 살린 데일리·스트릿 착장 사진 및 SNS 콘텐츠를 제작해 자연스러운 구매 전환을 만듭니다.
+        <span class="benefit-note">(협의 시 브랜드 상세페이지·SNS 2차 활용 가능)</span>
+      </p>
+    </div>
+
+  </div>
 </section>
 
 <!-- PARTNERSHIP -->
