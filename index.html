@@ -45,12 +45,45 @@ header {
   letter-spacing: -0.5px;
 }
 
-.logo-sub {
-  margin-left: 10px;
-  font-size: 12px;
+.logo-paren {
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 0;
+  color: #777;
+}
+
+.hero-paren {
+  display: block;
+  margin-top: 8px;
+  font-size: clamp(20px, 3vw, 30px);
+  letter-spacing: 0;
+  font-weight: bold;
+  opacity: 0.85;
+}
+
+.hero-handle {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 8px 16px;
+  border: 1px solid rgba(255,255,255,0.8);
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
   font-weight: bold;
   letter-spacing: 1.5px;
-  color: #888;
+  transition: 0.3s;
+}
+
+.hero-handle:hover {
+  background: #fff;
+  color: #171717;
+}
+
+.handle-note {
+  margin-top: 8px;
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: #999;
 }
 
 .hero .hero-tag {
@@ -486,9 +519,8 @@ footer {
     font-size: 20px;
   }
 
-  .logo-sub {
-    font-size: 10px;
-    margin-left: 6px;
+  .logo-paren {
+    font-size: 12px;
   }
 
   nav a {
@@ -541,7 +573,7 @@ footer {
 
 <!-- HEADER -->
 <header>
-  <div class="logo">키작모<span class="logo-sub">@181.short</span></div>
+  <div class="logo">키작모<span class="logo-paren"> (키 작은 모델)</span></div>
 
   <nav>
     <a href="#about">ABOUT</a>
@@ -555,8 +587,9 @@ footer {
 <!-- MAIN -->
 <section class="hero">
   <div>
-    <h1>키작모</h1>
+    <h1>키작모<span class="hero-paren">(키 작은 모델)</span></h1>
     <p class="hero-tag">모델치곤 작은 181cm의 데일리룩</p>
+    <a class="hero-handle" href="https://www.instagram.com/181.short/" target="_blank" rel="noopener noreferrer">@181.short</a>
     <p>FASHION · DAILY · LIFESTYLE</p>
   </div>
 </section>
@@ -650,13 +683,14 @@ footer {
 
   <div class="social-links">
     <a class="instagram-btn" href="https://www.instagram.com/181.short/" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>
-    <a class="instagram-btn" href="https://www.youtube.com/channel/UCECNcIEltGWPKZkYis777mA" target="_blank" rel="noopener noreferrer">YOUTUBE ↗</a>
+    <a class="instagram-btn" href="https://www.youtube.com/@181_short" target="_blank" rel="noopener noreferrer">YOUTUBE ↗</a>
     <a class="instagram-btn" href="https://www.tiktok.com/@181.short" target="_blank" rel="noopener noreferrer">TIKTOK ↗</a>
   </div>
 
   <div class="instagram-id">
     @181.short
   </div>
+  <div class="handle-note">YOUTUBE @181_short</div>
 
   <div class="instagram-desc">
     FOLLOW MY DAILY FASHION & LIFESTYLE
@@ -762,7 +796,7 @@ footer {
 
 <!-- FOOTER -->
 <footer>
-  © 2026 키작모 · @181.short
+  © 2026 키작모 (키 작은 모델) · @181.short
   <br><br>
   <a href="mailto:jakedo6018@gmail.com">jakedo6018@gmail.com</a>
   <br><br>
