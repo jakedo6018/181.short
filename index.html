@@ -2,6 +2,13 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
+<!-- Google tag (애널리틱스 방문자 통계) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N9TQJ2RP"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>키작모 (키 작은 모델) | 181cm 데일리룩</title>
@@ -825,6 +832,9 @@ form.addEventListener('submit', async (event) => {
     });
 
     if (response.ok) {
+      if (typeof gtag === 'function') {
+        gtag('event', 'generate_lead', { form_name: 'partnership' });
+      }
       form.reset();
       formStatus.textContent = '제휴 문의가 정상적으로 전송되었습니다. 감사합니다!';
       formStatus.className = 'form-status success';
