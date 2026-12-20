@@ -4,7 +4,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>STREET.FIT.1006 | Fashion & Lifestyle</title>
+<title>키작모 (키 작은 모델) | 181cm 데일리룩</title>
+<meta name="description" content="키작모 · 모델치곤 작은 181cm의 데일리·스트릿 패션. 브랜드 협업 · 협찬 · 제휴 문의 환영.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jakedo6018.github.io/streetfit1006/">
+<meta property="og:title" content="키작모 (키 작은 모델) | 181cm 데일리룩">
+<meta property="og:description" content="모델치곤 작은 181cm의 데일리·스트릿 패션. 브랜드 협업 · 협찬 · 제휴 문의 환영.">
+<meta property="og:image" content="https://jakedo6018.github.io/streetfit1006/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23171717'/%3E%3Ctext x='32' y='46' font-family='Arial' font-weight='900' font-size='40' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
 
 <style>
 * {
@@ -32,9 +40,24 @@ header {
 }
 
 .logo {
-  font-size: 25px;
+  font-size: 26px;
   font-weight: 900;
-  letter-spacing: 2px;
+  letter-spacing: -0.5px;
+}
+
+.logo-sub {
+  margin-left: 10px;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  color: #888;
+}
+
+.hero .hero-tag {
+  margin-top: 18px;
+  font-size: clamp(17px, 2.4vw, 24px);
+  font-weight: bold;
+  letter-spacing: 0;
 }
 
 nav a {
@@ -239,9 +262,16 @@ nav a {
   color: #777;
 }
 
+.social-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
 .instagram-btn {
   display: inline-block;
-  margin-top: 25px;
   padding: 16px 38px;
   border: 1px solid #171717;
   color: #171717;
@@ -318,6 +348,23 @@ nav a {
   margin-top: 12px;
   font-size: 12px;
   color: #888;
+}
+
+.email-line {
+  margin-top: 22px;
+  font-size: 13px;
+  color: #777;
+  text-align: center;
+}
+
+.email-line a {
+  color: #171717;
+  font-weight: bold;
+}
+
+footer a {
+  color: #ddd;
+  text-decoration: none;
 }
 
 .partnership {
@@ -436,7 +483,12 @@ footer {
   }
 
   .logo {
-    font-size: 17px;
+    font-size: 20px;
+  }
+
+  .logo-sub {
+    font-size: 10px;
+    margin-left: 6px;
   }
 
   nav a {
@@ -464,6 +516,16 @@ footer {
     min-height: 280px;
   }
 
+  .social-links {
+    gap: 8px;
+  }
+
+  .instagram-btn {
+    padding: 13px 14px;
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
+
   .hero {
     min-height: 520px;
   }
@@ -479,7 +541,7 @@ footer {
 
 <!-- HEADER -->
 <header>
-  <div class="logo">STREET.FIT.1006</div>
+  <div class="logo">키작모<span class="logo-sub">@181.short</span></div>
 
   <nav>
     <a href="#about">ABOUT</a>
@@ -493,7 +555,8 @@ footer {
 <!-- MAIN -->
 <section class="hero">
   <div>
-    <h1>OWN YOUR<br>STREET.</h1>
+    <h1>키작모</h1>
+    <p class="hero-tag">모델치곤 작은 181cm의 데일리룩</p>
     <p>FASHION · DAILY · LIFESTYLE</p>
   </div>
 </section>
@@ -554,7 +617,7 @@ footer {
       <div>
         <div class="slot-num">PARTNER BRAND 03</div>
         <h3 class="slot-title">YOUR BRAND HERE</h3>
-        <p class="slot-desc">STREET.FIT.1006과 함께할 브랜드를 기다리고 있어요. 제휴 문의를 남겨주세요.</p>
+        <p class="slot-desc">키작모와 함께할 브랜드를 기다리고 있어요. 제휴 문의를 남겨주세요.</p>
       </div>
       <a class="sponsor-link" href="#partnership">제휴 문의하기 →</a>
     </article>
@@ -568,7 +631,8 @@ footer {
   <h2>ABOUT US</h2>
 
   <p>
-    STREET.FIT.1006<br><br>
+    키작모 (키 작은 모델)<br><br>
+    모델치곤 작은 181cm.<br>
     패션에는 정답이 없습니다.<br>
     나만의 스타일, 나만의 감성,<br>
     그리고 매일의 특별한 순간을 기록합니다.<br><br>
@@ -584,18 +648,14 @@ footer {
 
   <p>우리의 일상과 스타일을 함께해요.</p>
 
-  <a
-    class="instagram-btn"
-    href="https://www.instagram.com/street.fit1006?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw=="
-    target="_blank"
-    rel="noopener noreferrer">
-
-    INSTAGRAM ↗
-
-  </a>
+  <div class="social-links">
+    <a class="instagram-btn" href="https://www.instagram.com/181.short/" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>
+    <a class="instagram-btn" href="https://www.youtube.com/channel/UCECNcIEltGWPKZkYis777mA" target="_blank" rel="noopener noreferrer">YOUTUBE ↗</a>
+    <a class="instagram-btn" href="https://www.tiktok.com/@181.short" target="_blank" rel="noopener noreferrer">TIKTOK ↗</a>
+  </div>
 
   <div class="instagram-id">
-    @street.fit1006
+    @181.short
   </div>
 
   <div class="instagram-desc">
@@ -608,7 +668,7 @@ footer {
 <section class="benefits" id="benefits">
 
   <h2>WHY PARTNER WITH US</h2>
-  <p class="sub">STREET.FIT.1006과 함께하는 브랜드 제휴 방식</p>
+  <p class="sub">키작모와 함께하는 브랜드 제휴 방식</p>
 
   <div class="benefit-grid">
 
@@ -696,11 +756,15 @@ footer {
 
   </form>
 
+  <p class="email-line">메일로 문의하셔도 좋아요 · <a href="mailto:jakedo6018@gmail.com">jakedo6018@gmail.com</a></p>
+
 </section>
 
 <!-- FOOTER -->
 <footer>
-  © 2026 STREET.FIT.1006
+  © 2026 키작모 · @181.short
+  <br><br>
+  <a href="mailto:jakedo6018@gmail.com">jakedo6018@gmail.com</a>
   <br><br>
   FASHION · DAILY · LIFESTYLE
 </footer>
